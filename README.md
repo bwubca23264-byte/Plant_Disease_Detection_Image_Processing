@@ -9,7 +9,7 @@
 [![Architecture](https://img.shields.io/badge/Model-EfficientNetB4-2E7D32.svg)](#model-architecture--performance)
 [![Accuracy](https://img.shields.io/badge/Test%20Accuracy-90.82%25-brightgreen.svg)](#model-architecture--performance)
 
-An end-to-end deep learning and full-stack web application designed to detect and classify plant leaf diseases early and accurately. Built on an **EfficientNetB4** convolutional neural network trained across **39 plant health and disease categories**, the **PHASAL** web interface enables users to upload a leaf image and receive instant disease identification, root-cause diagnostics, and actionable treatment recommendations.
+An end-to-end deep learning and full-stack web application designed to detect and classify plant leaf diseases early and accurately. Built on an **EfficientNetB4** convolutional neural network trained across **39 plant health and disease categories**, the web interface enables users to upload a leaf image and receive instant disease identification, root-cause diagnostics, and actionable treatment recommendations.
 
 ---
 
@@ -60,7 +60,7 @@ An end-to-end deep learning and full-stack web application designed to detect an
 ```text
 Plant-Disease-Detection-System/
 ├── models/
-│   └── your_model_file.keras       # Pre-trained EfficientNetB4 model weights
+│   └── model_file.keras       # Pre-trained EfficientNetB4 model weights
 ├── static/
 │   ├── css/
 │   │   ├── bootstrap.min.css       # Bootstrap v5.3.3 core stylesheet
@@ -128,7 +128,7 @@ pip install -r requirements.txt
 Because the trained model file exceeds GitHub's standard file size limit, download the pre-trained model weights from Google Drive and place them inside the `models/` directory:
 
 1. **Download the Model:**
-   - Open the shared [Google Drive Model Link](#) *(replace `#` with your active Google Drive share URL)* and click **Download** to save the `.keras` model file to your computer.
+   - Open the shared [Google Drive Model Link](#) *(replace `#` with active Google Drive share URL)* and click **Download** to save the `.keras` model file to your computer.
 2. **Create the `models` Folder:**
    - From the root directory of the project, create the `models` directory if it does not already exist:
      ```bash
@@ -166,18 +166,18 @@ Because the trained model file exceeds GitHub's standard file size limit, downlo
 
 ## ▶️ Running the Application
 
-1. Ensure your virtual environment is active and you are in the root project directory.
+1. Ensure your virtual environment is active in the root project directory.
 2. Start the Flask development server:
    ```bash
    python app.py
    ```
-3. Once the server starts, open your browser and navigate to the local URL displayed in the terminal:
+3. Once the server starts, open browser and navigate to the local URL displayed in the terminal:
    ```text
    * Serving Flask app 'app'
    * Debug mode: on
    * Running on http://127.0.0.1:5000
    ```
-4. Visit **`http://127.0.0.1:5000`** in your web browser.
+4. Visit **`http://127.0.0.1:5000`** in web browser.
 
 ---
 
@@ -192,7 +192,7 @@ Because the trained model file exceeds GitHub's standard file size limit, downlo
 
 ### Example Diagnostic Output
 
-When a leaf image (e.g., `Apple_tree_leaf.jpg`) is uploaded, the **PHASAL** interface displays:
+When a leaf image (e.g., `Apple_tree_leaf.jpg`) is uploaded, the interface displays:
 
 ```text
 +-----------------------------------------------------------------------+
