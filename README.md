@@ -17,16 +17,6 @@ An end-to-end deep learning and full-stack web application designed to detect an
 
 - [Key Features](#-key-features)
 - [Model Architecture & Performance](#-model-architecture--performance)
-- [Project Directory Structure](#-project-directory-structure)
-- [Tech Stack](#-tech-stack)
-- [Installation & Setup Guide](#-installation--setup-guide)
-  - [Step 1: Clone the Repository](#step-1-clone-the-repository)
-  - [Step 2: Create & Activate a Virtual Environment](#step-2-create--activate-a-virtual-environment)
-  - [Step 3: Install Dependencies](#step-3-install-dependencies)
-  - [Step 4: Download and Place the Pre-Trained Model](#step-4-download-and-place-the-pre-trained-model)
-  - [Step 5: Configure the Model Path in `app.py`](#step-5-configure-the-model-path-in-apppy)
-- [Running the Application](#-running-the-application)
-- [Application Workflow & Sample Output](#-application-workflow--sample-output)
 - [Supported Plant & Disease Classes (39 Categories)](#-supported-plant--disease-classes-39-categories)
 - [Author](#-author)
 
